@@ -8,14 +8,13 @@
 ### 👤 Informasi Mahasiswa
 | Keterangan | Detail |
 | :--- | :--- |
-| **Nama Lengkap** | [Indah Khairunnisah] |
-| **NIM** | [241061004] |
+| **Nama Lengkap** | Indah Khairunnisah |
+| **NIM** | 241061004 |
 | **Mata Kuliah** | Analisis Data Kategorik |
 ---
 
 ### 📝 Deskripsi Tugas
-*(Tuliskan sedikit penjelasan di sini, misalnya:)*
-Repository ini berisi script dan laporan mengenai pemodelan regresi Poisson untuk menganalisis faktor-faktor yang mempengaruhi... (tulis topik tugas Anda).
+*Analisis data kategorik adalah "jembatan" untuk memahami data yang tidak berbentuk angka desimal/pecahan. Fokus utamanya adalah menghitung peluang (probabilitas), membandingkan proporsi antar kelompok, dan memodelkan hubungan sebab-akibat untuk data yang berbentuk label atau hitungan kejadian.*
 
 ### 🛠️ Tools & Bahasa Pemrograman
 <p align="left">
